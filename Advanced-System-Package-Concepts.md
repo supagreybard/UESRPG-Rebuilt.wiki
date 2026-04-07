@@ -1,0 +1,4 @@
+This page details the more advanced aspects of how the system module works under-the-hood. For most people, this level of knowledge is mostly unnecessary; but if you want to create and effectively use custom content, like homebrew races, NPC Profiles, etc, this guide should help you take advantage of the system's features so you can get what you want out of its use.
+
+# Slugs
+You'll notice that most foundry entities for this system have a text input for a "slug". This slug helps UESRPG Rebuilt easily target specific entities, usually for the purposes of connecting two entities together during play, like a character to a chosen race during character creation.
